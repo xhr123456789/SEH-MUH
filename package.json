@@ -1,0 +1,11 @@
+{
+  "name": "zp_file_server",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ./app.js"
+  },
+  "dependencies": {
+    "formidable": "^1.2.1",
+    "zip-local": "^0.3.4"
+  }
+}
